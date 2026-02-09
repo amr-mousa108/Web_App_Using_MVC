@@ -106,7 +106,7 @@ Before running this project, make sure you have:
 
 **Step 1: Get the code**
 ```bash
-git clone https://github.com/YourUsername/EmployeeManagementSystem.git
+git clone https://github.com/amr-mousa108/EmployeeManagementSystem.git
 ```
 
 **Step 2: Configure database**
